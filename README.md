@@ -104,16 +104,6 @@ WebSocket reconnect/replay	Not yet recorded	Disconnect, wait for balls, reconnec
 Predictions and leaderboard	Not yet recorded	Test exact, adjacent and incorrect buckets
 Chat moderation/rate limit	Not yet recorded	Test the configured limit and moderation response
 Incognito deployment check	Not yet recorded	Verify the public URL without being logged in
-🧠 AI Usage Log
-AI tools were used as development support for explaining concepts, brainstorming implementation approaches, troubleshooting errors, and reviewing possible improvements. I reviewed the resulting code, integrated changes into the project, and am responsible for understanding and explaining the submitted implementation. AI-generated suggestions were not treated as proof that a feature works; features should be marked verified only after testing.
-🏗️ Architecture
-See [ARCHITECTURE.md](./ARCHITECTURE.md) for the system diagram, data model, event flow, and design trade-offs. Add that file to the repository before submission if it is not already present.
-⚠️ Known Limitations
-- The match is a simulated demo feed, not a licensed real-world live-score data provider.
-- The simulator and SQLite database are designed for a single running backend instance.
-- Redis-based multi-instance fan-out and a 100,000-client load test are not implemented by default.
-- AI commentary depends on configuring a valid provider API key; fallback behavior is used when AI is unavailable.
-- Match Q&A supports a limited set of questions and intentionally does not invent answers for unsupported queries.
 👩‍💻 Developer
 Pravallika Gangedla
 Project: Krikbuzz Live
