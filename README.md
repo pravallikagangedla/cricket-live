@@ -96,7 +96,7 @@ http://localhost:5173
 ## 🌐 Live Demo
 
 **Live Application:**  
-https://cricket-live-atsk.vercel.app/
+https://cricket-live-atsk-git-main-gpravallika.vercel.app/
 
 **GitHub Repository:**  
 https://github.com/pravallikagangedla/cricket-live
